@@ -1,0 +1,68 @@
+{
+  "name": "pluralpier",
+  "version": "0.1.0",
+  "description": "Review source changes against translated JSON, preview ICU messages and exchange checked edits offline",
+  "author": "cobalt-otter",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://cobalt-otter.github.io/pluralpier/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cobalt-otter/pluralpier.git"
+  },
+  "keywords": [
+    "i18n",
+    "localization",
+    "translation",
+    "icu",
+    "review",
+    "json",
+    "internationalization",
+    "cli"
+  ],
+  "bin": {
+    "pluralpier": "dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist/index.js",
+    "dist/cli.js",
+    "dist/*.d.ts",
+    "dist/engine/*.d.ts",
+    "examples",
+    "docs",
+    "site",
+    "README.zh-CN.md",
+    "CONTRIBUTING.md",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "npm run build:core && node scripts/bundle.mjs && npm run build:web",
+    "build:core": "tsc -p tsconfig.json",
+    "build:web": "tsc -p web && node scripts/site.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/studio.mjs",
+    "test:package": "node tests/package.mjs",
+    "verify": "npm run build && npm test && npm run test:browser && npm run test:package",
+    "notices": "node scripts/notices.mjs --write",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "playwright": "1.66.1",
+    "typescript": "5.9.3",
+    "@formatjs/icu-messageformat-parser": "3.5.23",
+    "intl-messageformat": "13.0.0",
+    "jsonc-parser": "3.3.1"
+  }
+}

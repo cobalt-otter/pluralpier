@@ -1,0 +1,106 @@
+{
+  "format": "pluralpier.patch/1",
+  "sourceLocale": "en",
+  "targetLocale": "zh-CN",
+  "syntax": "icu",
+  "changes": [
+    {
+      "key": "/booking/charge",
+      "source": "Pay {amount, number} credits",
+      "previous": "Pay {amount, number} credits",
+      "before": "支付 {amount} 积分",
+      "value": "支付 {amount, number} 积分"
+    },
+    {
+      "key": "/booking/count",
+      "source": "{count, plural, =0 {No tickets selected} one {One ticket selected} other {# tickets selected}}",
+      "previous": null,
+      "before": null,
+      "value": "{count, plural, =0 {尚未选票} other {已选 # 张票}}"
+    },
+    {
+      "key": "/booking/email",
+      "source": "We sent your pass to {email}.",
+      "previous": "We sent your pass to {email}.",
+      "before": "通票已发送至 {address}。",
+      "value": "通票已发送至 {email}。"
+    },
+    {
+      "key": "/booking/primary",
+      "source": "Reserve a seat",
+      "previous": null,
+      "before": null,
+      "value": "预留座位"
+    },
+    {
+      "key": "/booking/reserveButton",
+      "source": null,
+      "previous": "Reserve a seat",
+      "before": "预留座位",
+      "value": null
+    },
+    {
+      "key": "/common/oldLink",
+      "source": null,
+      "previous": "View last year’s guide",
+      "before": "查看去年的活动手册",
+      "value": null
+    },
+    {
+      "key": "/common/retry",
+      "source": "Try again",
+      "previous": "Try again",
+      "before": " 重试",
+      "value": "重试"
+    },
+    {
+      "key": "/entrance/lost",
+      "source": "Contact the box office",
+      "previous": null,
+      "before": null,
+      "value": "联系售票处"
+    },
+    {
+      "key": "/entrance/pass",
+      "source": "Scan your wristband",
+      "previous": "Scan your wristband",
+      "before": "请扫描手环",
+      "value": "请扫描腕带"
+    },
+    {
+      "key": "/schedule/date",
+      "source": "{date, date, long}",
+      "previous": "{date, date, long}",
+      "before": "{date, date, long}",
+      "value": "日期：{date, date, long}"
+    },
+    {
+      "key": "/schedule/day",
+      "source": "{day, select, sat {Saturday} sun {Sunday} other {All days}}",
+      "previous": "{day, select, sat {Saturday} sun {Sunday} other {All days}}",
+      "before": "{day, select, sat {周六} other {全部日期}}",
+      "value": "{day, select, sat {周六} sun {周日} other {全部日期}}"
+    },
+    {
+      "key": "/schedule/late",
+      "source": "Doors close ten minutes after the start.",
+      "previous": "Doors close five minutes after the start.",
+      "before": "活动开始五分钟后停止入场。",
+      "value": "活动开始十分钟后停止入场。"
+    },
+    {
+      "key": "/tickets/gate",
+      "source": "Enter at the North Gate from {time}.",
+      "previous": "Enter at the South Gate from {time}.",
+      "before": "请从 {time} 起由南门入场。",
+      "value": "请从 {time} 起由北门入场。"
+    },
+    {
+      "key": "/tickets/refund",
+      "source": "You can get a full refund up to 2 hours before the first event.",
+      "previous": "You can get a full refund up to 48 hours before the first event.",
+      "before": "申请全额退款须至少提前 48 小时，时间以首场活动开始为准。",
+      "value": "申请全额退款须至少提前 2 小时，时间以首场活动开始为准。"
+    }
+  ]
+}

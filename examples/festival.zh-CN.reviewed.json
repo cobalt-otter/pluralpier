@@ -1,0 +1,60 @@
+{
+  "tickets": {
+    "title": "你的艺术节通票",
+    "refund": "申请全额退款须至少提前 2 小时，时间以首场活动开始为准。",
+    "holder": "{name} 的通票",
+    "access": "入场时请出示腕带。",
+    "gate": "请从 {time} 起由北门入场。",
+    "seats": "{seats, plural, =0 {已售罄} other {还剩 # 个座位}}",
+    "wallet": "将通票保存到钱包",
+    "support": "联系售票处"
+  },
+  "booking": {
+    "title": "预约工作坊",
+    "confirm": "确认预约",
+    "charge": "支付 {amount, number} 积分",
+    "hold": "座位将为你保留 {minutes, plural, other {# 分钟}}。",
+    "expired": "预约已过期，请重新选择场次。",
+    "email": "通票已发送至 {email}。",
+    "success": "预约成功",
+    "count": "{count, plural, =0 {尚未选票} other {已选 # 张票}}",
+    "primary": "预留座位"
+  },
+  "schedule": {
+    "title": "周末活动安排",
+    "day": "{day, select, sat {周六} sun {周日} other {全部日期}}",
+    "starts": "{time, time, short} 开始",
+    "date": "日期：{date, date, long}",
+    "room": "{room} 号房间",
+    "saved": "已添加到你的日程",
+    "maps": "打开场地地图",
+    "info": "查看工作坊详情",
+    "late": "活动开始十分钟后停止入场。"
+  },
+  "entrance": {
+    "title": "入场须知",
+    "arrival": "请在西门签到",
+    "welcome": "欢迎，{name}！",
+    "pass": "请扫描腕带",
+    "step": "第 {step, number} 步，共 {steps, number} 步",
+    "rules": "请阅读<link>入场须知</link>。",
+    "lost": "联系售票处"
+  },
+  "artists": {
+    "title": "走近创作者",
+    "studio": "工作室 {number}",
+    "follow": "关注 {artist}",
+    "next": "下一场演出",
+    "slot": "{time}，{venue}",
+    "archive": "查看往期作品"
+  },
+  "common": {
+    "save": "保存",
+    "back": "返回",
+    "close": "关闭",
+    "cancel": "取消",
+    "retry": "重试",
+    "help": "获取帮助",
+    "skip": "跳到活动安排"
+  }
+}

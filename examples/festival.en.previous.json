@@ -1,0 +1,59 @@
+{
+  "tickets": {
+    "title": "Your festival pass",
+    "refund": "You can get a full refund up to 48 hours before the first event.",
+    "holder": "Pass for {name}",
+    "access": "Show your wristband at the entrance.",
+    "gate": "Enter at the South Gate from {time}.",
+    "seats": "{seats, plural, =0 {Sold out} one {One seat left} other {# seats left}}",
+    "wallet": "Save pass to wallet",
+    "support": "Contact the box office"
+  },
+  "booking": {
+    "title": "Book a workshop",
+    "confirm": "Confirm booking",
+    "charge": "Pay {amount, number} credits",
+    "hold": "Your seats are held for {minutes, plural, one {# minute} other {# minutes}}.",
+    "expired": "Your reservation expired. Choose another session.",
+    "email": "We sent your pass to {email}.",
+    "success": "Booking confirmed",
+    "reserveButton": "Reserve a seat"
+  },
+  "schedule": {
+    "title": "Weekend programme",
+    "day": "{day, select, sat {Saturday} sun {Sunday} other {All days}}",
+    "starts": "Starts at {time, time, short}",
+    "date": "{date, date, long}",
+    "room": "Room {room}",
+    "saved": "Saved to your schedule",
+    "maps": "Open venue map",
+    "info": "View workshop details",
+    "late": "Doors close five minutes after the start."
+  },
+  "entrance": {
+    "title": "At the gate",
+    "arrival": "Check in at the West Gate",
+    "welcome": "Welcome, {name}!",
+    "pass": "Scan your wristband",
+    "step": "Step {step, number} of {steps, number}",
+    "rules": "Read the <link>entry guidelines</link>."
+  },
+  "artists": {
+    "title": "Meet the makers",
+    "studio": "Studio {number}",
+    "follow": "Follow {artist}",
+    "next": "Next performance",
+    "slot": "{time} at {venue}",
+    "archive": "View the archive"
+  },
+  "common": {
+    "save": "Save",
+    "back": "Back",
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "help": "Get help",
+    "skip": "Skip to the programme",
+    "oldLink": "View last year’s guide"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+site/
+portable/
+test-results/
+playwright-report/
+*.tgz
+*.log
+.cache/
+.DS_Store
+.env*
